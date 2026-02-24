@@ -1,0 +1,9 @@
+{
+  "name": "JamLink",
+  "description": "Connect with people in Jamaica and explore the island with AI-powered insights, maps, and image tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
